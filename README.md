@@ -1,6 +1,6 @@
 <h1 align="center">Guten Tag 👋, I'm Twishanu Aich Roy</h1>
-<h3 align="center">AI Engineer with 2 years of professional work experience at Tata Consultancy Services. Currently a Computer Science Masters Student at RPTU Kaiserslautern.</h3>
-<br>
+<h3 align="left">AI Engineer with 2 years of professional work experience at Tata Consultancy Services. Currently a Computer Science Masters Student at RPTU Kaiserslautern.</h3>
+
 - 💬 Ask me about **Neural Networks, Molecular Biology**
 
 - 📫 How to reach me **twishanuaichroy@gmail.com**
