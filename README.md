@@ -1,5 +1,6 @@
-<h1 align="center">Guten Tag 👋, I'm Twishanu Aich Roy</h1>
+<h1 align="center">Guten Tag 👋, I'm Twishanu</h1>
 <h4 align="center">AI Engineer with 2 years of professional work experience at TCS. Currently pursuing M.S in Computer Science at RPTU Kaiserslautern.</h3>
+<p align="left">
 
 - 💬 Ask me about **Neural Networks, Molecular Biology**
 
