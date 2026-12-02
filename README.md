@@ -1,8 +1,6 @@
 
 <div align="center">
 
-  <h1>Guten Tag, I'm Twishanu</h1>
-
   <h3>
     AI Engineer with 2 years of professional experience at Tata Consultancy Services (TCS).
     Currently pursuing Master's degree in Computer Science at RPTU Kaiserslautern, Germany.
