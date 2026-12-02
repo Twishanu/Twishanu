@@ -1,11 +1,11 @@
 
 <div align="center">
 
-  <h1>Guten Tag 👋, I'm Twishanu</h1>
+  <h1>Guten Tag, I'm Twishanu</h1>
 
   <h3>
     AI Engineer with 2 years of professional experience at Tata Consultancy Services (TCS).
-    Currently pursuing my Master's degree in Computer Science at RPTU Kaiserslautern, Germany.
+    Currently pursuing Master's degree in Computer Science at RPTU Kaiserslautern, Germany.
   </h3>
 
 </div>
@@ -14,7 +14,7 @@
 
 ### 💡 About Me
 
-- 💬 Ask me about **Neural Networks and AI in Molecular Biology**
+- 💬 Ask me about **Neural Networks, Molecular Biology**
 - 📫 Reach me at **[twishanuaichroy@gmail.com](mailto:twishanuaichroy@gmail.com)**
 - ⚡ Fun fact: **I'm passionate about learning and teaching foreign languages.**
 
